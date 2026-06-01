@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aventura Misteriosa</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        background: linear-gradient(to bottom, #1a1a2e, #16213e);
+        color: white;
+        min-height: 100vh;
+    }
+
+    /* Tela de capa */
+    .capa {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        text-align: center;
+    }
+
+    .capa h1 {
+        font-size: 4rem;
+        margin-bottom: 20px;
+        text-shadow: 2px 2px 10px black;
+    }
+
+    .capa p {
+        font-size: 1.2rem;
+        margin-bottom: 30px;
+    }
+
+    .botao {
+        background-color: #ff9800;
+        color: white;
+        border: none;
+        padding: 15px 35px;
+        font-size: 1.2rem;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .botao:hover {
+        background-color: #e68900;
+        transform: scale(1.05);
+    }
+
+    /* Conteúdo da aventura */
+    .aventura {
+        display: none;
+        padding: 40px;
+        text-align: center;
+    }
+</style>
+</head>
+
+<body>
+
+    <!-- Tela inicial -->
+    <div class="capa" id="capa">
+        <h1>🏹 Aventura na Floresta Perdida</h1>
+        <p>Prepare-se para explorar lugares misteriosos e tomar decisões importantes.</p>
+        <button class="botao" onclick="iniciarAventura()">
+            Iniciar Aventura
+        </button>
+    </div>
+
+    <!-- Início da história -->
+    <div class="aventura" id="aventura">
+        <h2>A aventura começou!</h2>
+        <p>Você está diante de uma floresta antiga. Qual caminho deseja seguir?</p>
+    </div>
+
+<script>
+    function iniciarAventura() {
+        document.getElementById("capa").style.display = "none";
+        document.getElementById("aventura").style.display = "block";
+    }
+</script>
+
+</body>
+</html>
